@@ -1,5 +1,5 @@
 {
-  "name": "@modelcontextprotocol/server-sequential-thinking-server",
+  "name": "@iflow-mcp/mahecode-gamethinking-mcp-server",
   "version": "0.8.2",
   "description": "MCP server for sequential thinking and problem solving with Three.js game engine",
   "license": "MIT",
@@ -8,7 +8,7 @@
   "bugs": "https://github.com/modelcontextprotocol/servers/issues",
   "type": "module",
   "bin": {
-    "mcp-server-sequential-thinking": "dist/index.js"
+    "iflow-mcp-mahecode-gamethinking-mcp-server": "dist/index.js"
   },
   "files": [
     "dist"
